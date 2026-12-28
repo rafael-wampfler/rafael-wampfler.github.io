@@ -24,7 +24,7 @@ sections:
 
         | Years | Name | Focus |
         |---|---|---|
-        | from 1 Dec 2026 | Laura Wölfroth | LLMs (agency, identity), animation and augmented reality |
+        | 2026 – present | Laura Wülfroth | LLMs (agency, identity), animation and augmented reality |
         | 2021 – 2023 | Chen Yang | Digital Einstein |
 
         ## Student Research Assistants

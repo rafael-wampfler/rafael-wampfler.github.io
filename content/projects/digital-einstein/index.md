@@ -48,9 +48,10 @@ The SIGGRAPH Asia 2024 demonstration paper *"Immersive Conversations with Digita
 
 ## Key Results
 
-Digital Einstein was demonstrated at 25 events (2023–2026):
+Digital Einstein was demonstrated at 26 events (2023–2026):
 
 **2026**
+- **Digitaltag Vaduz** (Vaduz, Liechtenstein)
 - **wow² Space – meet ETH** (ETH Zurich, Switzerland) — second edition *Humans and Space*, 31 October – 1 November 2026
 - **Zurich Film Festival** (Zurich, Switzerland)
 - **Zug Innovation Day** (Zug, Switzerland)

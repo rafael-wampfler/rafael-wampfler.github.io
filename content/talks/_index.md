@@ -44,6 +44,7 @@ sections:
 
         | Years | Course | Institution |
         |---|---|---|
+        | 2026 | Visual Computing (Fall) | ETH Zurich |
         | 2026 | Parallel Programming (Spring) | ETH Zurich |
         | 2023–2024 | Digital Humans (Spring) | ETH Zurich |
         | 2022–2024 | Visual Computing (Fall) | ETH Zurich |
