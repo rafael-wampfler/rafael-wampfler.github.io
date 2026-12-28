@@ -6,7 +6,7 @@
 # Website name (set in params.yaml under hugoblox.branding.name)
 title: 'Dr. Rafael Wampfler'
 # Website URL
-baseURL: 'https://rafael-wampfler.github.io/'
+baseURL: 'https://rafael.wampfler.net/'
 
 ############################
 ## LANGUAGE
