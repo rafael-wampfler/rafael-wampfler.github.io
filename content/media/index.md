@@ -49,6 +49,10 @@ photo_groups:
   - title: Digital Einstein
     caption: The installation, the team, and ETH President Joël Mesot in conversation with Digital Einstein
     photos: [digital-einstein-installation-1, digital-einstein-installation-2, digital-einstein-team, joel-mesot-digital-einstein]
+  - title: Digitaltag
+    location: Vaduz
+    date: '2026'
+    photos: [digitaltag-vaduz-2026-1, digitaltag-vaduz-2026-2, digitaltag-vaduz-2026-3]
   - title: Kluge Integration von KI in die Bildung – Chancen von KI-Avataren
     location: ETH Zurich
     date: October 2026
